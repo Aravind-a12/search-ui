@@ -1,82 +1,117 @@
 [
-  {
-    "id": 1,
-    "title": "React Components",
-    "description": "Learn how to build reusable React components",
-    "category": "Tutorial",
-    "icon": "code",
-    "popularity": 95
-  },
-  {
-    "id": 2,
-    "title": "JavaScript ES6+",
-    "description": "Modern JavaScript features and syntax",
-    "category": "Guide",
-    "icon": "book",
-    "popularity": 88
-  },
-  {
-    "id": 3,
-    "title": "CSS Animations",
-    "description": "Creating smooth animations with CSS",
-    "category": "Tutorial",
-    "icon": "palette",
-    "popularity": 92
-  },
-  {
-    "id": 4,
-    "title": "Node.js Backend",
-    "description": "Building server-side applications with Node.js",
-    "category": "Course",
-    "icon": "server",
-    "popularity": 85
-  },
-  {
-    "id": 5,
-    "title": "Database Design",
-    "description": "Best practices for database architecture",
-    "category": "Guide",
-    "icon": "database",
-    "popularity": 78
-  },
-  {
-    "id": 6,
-    "title": "UI/UX Design",
-    "description": "Creating beautiful user interfaces",
-    "category": "Design",
-    "icon": "paint-brush",
-    "popularity": 90
-  },
-  {
-    "id": 7,
-    "title": "API Development",
-    "description": "Building RESTful APIs and GraphQL",
-    "category": "Tutorial",
-    "icon": "plug",
-    "popularity": 87
-  },
-  {
-    "id": 8,
-    "title": "Mobile Development",
-    "description": "React Native and mobile app development",
-    "category": "Course",
-    "icon": "mobile",
-    "popularity": 82
-  },
-  {
-    "id": 9,
-    "title": "Testing Strategies",
-    "description": "Unit testing and integration testing",
-    "category": "Guide",
-    "icon": "flask",
-    "popularity": 75
-  },
-  {
-    "id": 10,
-    "title": "Performance Optimization",
-    "description": "Making your applications faster",
-    "category": "Tutorial",
-    "icon": "tachometer",
-    "popularity": 89
-  }
+    {
+        "id": 1,
+        "title": "Randall Johnsson",
+        "description": "Active now",
+        "category": "People",
+        "type": "person",
+        "icon": "user",
+        "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=40&h=40&fit=crop&crop=face",
+        "status": "online",
+        "popularity": 95
+    },
+    {
+        "id": 2,
+        "title": "Random Michal Folder",
+        "description": "in Photos • Edited 12m ago",
+        "category": "Files",
+        "type": "folder",
+        "icon": "folder",
+        "fileCount": "12 Files",
+        "popularity": 88
+    },
+    {
+        "id": 3,
+        "title": "crative_file_frandkies.jpg",
+        "description": "in Photos/Assets • Edited 12m ago",
+        "category": "Files",
+        "type": "image",
+        "icon": "image",
+        "popularity": 92
+    },
+    {
+        "id": 4,
+        "title": "Kristinge Karand",
+        "description": "Active 2d ago",
+        "category": "People",
+        "type": "person",
+        "icon": "user",
+        "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=40&h=40&fit=crop&crop=face",
+        "status": "away",
+        "popularity": 85
+    },
+    {
+        "id": 5,
+        "title": "files_krande_michelle.avi",
+        "description": "in Videos • Added 12m ago",
+        "category": "Files",
+        "type": "video",
+        "icon": "video",
+        "popularity": 78
+    },
+    {
+        "id": 6,
+        "title": "Brand Guidelines.pdf",
+        "description": "in Documents • Modified 1h ago",
+        "category": "Files",
+        "type": "file",
+        "icon": "file",
+        "popularity": 90
+    },
+    {
+        "id": 7,
+        "title": "Random Data Sheet.xlsx",
+        "description": "in Spreadsheets • Created 3h ago",
+        "category": "Files",
+        "type": "file",
+        "icon": "file",
+        "popularity": 87
+    },
+    {
+        "id": 8,
+        "title": "Brandon Mitchell",
+        "description": "Active 1h ago",
+        "category": "People",
+        "type": "person",
+        "icon": "user",
+        "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&fit=crop&crop=face",
+        "status": "away",
+        "popularity": 82
+    },
+    {
+        "id": 9,
+        "title": "Design Team Chat",
+        "description": "Last message 2h ago",
+        "category": "Chats",
+        "type": "chat",
+        "icon": "comments",
+        "popularity": 75
+    },
+    {
+        "id": 10,
+        "title": "Project Discussion",
+        "description": "Last message 1d ago",
+        "category": "Chats",
+        "type": "chat",
+        "icon": "comments",
+        "popularity": 70
+    },
+    {
+        "id": 11,
+        "title": "My Tasks",
+        "description": "5 items • Updated 3h ago",
+        "category": "Lists",
+        "type": "list",
+        "icon": "list",
+        "popularity": 65
+    },
+    {
+        "id": 12,
+        "title": "Project Checklist",
+        "description": "12 items • Updated 1d ago",
+        "category": "Lists",
+        "type": "list",
+        "icon": "list",
+        "popularity": 60
+    }
 ]
