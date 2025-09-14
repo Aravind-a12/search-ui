@@ -91,13 +91,13 @@ const SearchBox = () => {
     // Handle input blur with delay to allow clicking on suggestions
     const handleBlur = () => {
         setTimeout(() => {
-            // Only close if settings dropdown is not open
-            if (!showSettings) {
+            // Only close if settings dropdown is not open and no suggestions are showing
+            if (!showSettings && !showSuggestions) {
                 setIsExpanded(false);
                 setShowSuggestions(false);
                 setSelectedIndex(-1);
             }
-        }, 200);
+        }, 500);
     };
 
     // Handle input change
@@ -154,6 +154,8 @@ const SearchBox = () => {
     const handleSettingsClick = (e) => {
         e.stopPropagation(); // Prevent closing the search
         e.preventDefault(); // Prevent any default behavior
+        // Prevent blur from firing
+        e.target.focus();
         setShowSettings(!showSettings);
     };
 
@@ -246,6 +248,7 @@ const SearchBox = () => {
                         icon={faCog}
                         className="settings-icon"
                         onClick={handleSettingsClick}
+                        onMouseDown={(e) => e.preventDefault()}
                     />
                 </div>
 
@@ -377,28 +380,28 @@ const SearchBox = () => {
                 {/* Settings Dropdown */}
                 {showSettings && (
                     <div className="settings-dropdown" onClick={(e) => e.stopPropagation()}>
-                        <div className="settings-item" onClick={(e) => handleToggleCategory(e, 'Files')}>
+                        <div className="settings-item" onClick={(e) => handleToggleCategory(e, 'Files')} onMouseDown={(e) => e.preventDefault()}>
                             <FontAwesomeIcon icon={faPaperclip} className="settings-icon-small" />
                             <span>Files</span>
                             <div className={`toggle-switch ${enabledCategories.Files ? 'active' : ''}`}>
                                 <div className="toggle-slider"></div>
                             </div>
                         </div>
-                        <div className="settings-item" onClick={(e) => handleToggleCategory(e, 'People')}>
+                        <div className="settings-item" onClick={(e) => handleToggleCategory(e, 'People')} onMouseDown={(e) => e.preventDefault()}>
                             <FontAwesomeIcon icon={faUser} className="settings-icon-small" />
                             <span>People</span>
                             <div className={`toggle-switch ${enabledCategories.People ? 'active' : ''}`}>
                                 <div className="toggle-slider"></div>
                             </div>
                         </div>
-                        <div className="settings-item" onClick={(e) => handleToggleCategory(e, 'Chats')}>
+                        <div className="settings-item" onClick={(e) => handleToggleCategory(e, 'Chats')} onMouseDown={(e) => e.preventDefault()}>
                             <FontAwesomeIcon icon={faComments} className="settings-icon-small" />
                             <span>Chats</span>
                             <div className={`toggle-switch ${enabledCategories.Chats ? 'active' : ''}`}>
                                 <div className="toggle-slider"></div>
                             </div>
                         </div>
-                        <div className="settings-item" onClick={(e) => handleToggleCategory(e, 'Lists')}>
+                        <div className="settings-item" onClick={(e) => handleToggleCategory(e, 'Lists')} onMouseDown={(e) => e.preventDefault()}>
                             <FontAwesomeIcon icon={faList} className="settings-icon-small" />
                             <span>Lists</span>
                             <div className={`toggle-switch ${enabledCategories.Lists ? 'active' : ''}`}>
